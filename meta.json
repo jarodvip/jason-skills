@@ -1,0 +1,181 @@
+{
+  "name": "江南春",
+  "display_name": "江南春",
+  "character": "celebrity",
+  "research_profile": "budget-friendly",
+  "classification": {
+    "language": "zh-CN",
+    "gallery_category": "Celebrity",
+    "tags": [
+      "品牌营销",
+      "定位理论",
+      "心智抢占",
+      "危机决策",
+      "商业战略",
+      "分众传媒",
+      "电梯媒体",
+      "创始人IP"
+    ]
+  },
+  "profile": "分众传媒创始人、董事长，中国电梯媒体模式开创者。从华东师大中文系诗人到广告大王，以'抢占心智'方法论和'人心红利'理念成为中国品牌营销领域最具影响力的思想家之一。经历三次重大危机（非典创业、金融危机断臂、浑水做空退市），每次都能逆势进化。擅长用金句、军事隐喻和二元对立框架表达复杂商业观点，既是理想主义布道者，也是现实主义商人。",
+  "tags": [
+    "品牌营销",
+    "定位理论",
+    "心智抢占",
+    "危机决策",
+    "商业战略",
+    "分众传媒",
+    "电梯媒体",
+    "创始人IP"
+  ],
+  "knowledge_sources": [
+    "《抢占心智》",
+    "《人心红利》系列",
+    "《利势：营销36法》",
+    "播客《温柔一刀》访谈",
+    "证券时报专访",
+    "虎嗅F&M创新节访谈",
+    "浑水做空事件相关报道",
+    "分众传媒年报与公开披露"
+  ],
+  "type": "celebrity",
+  "lifecycle": {
+    "status": "active",
+    "created_at": "2026-04-24T17:21:09.901524+00:00",
+    "updated_at": "2026-04-24T17:21:09.901524+00:00",
+    "version": "v1"
+  },
+  "generation": {
+    "engine": "dot-skill",
+    "character": "celebrity",
+    "research_profile": "budget-friendly",
+    "preset": "dot.celebrity.v1",
+    "prompt_bundle": {
+      "preset": "dot.celebrity.v1",
+      "intake": "prompts/celebrity/intake.md",
+      "research": "prompts/celebrity/research.md",
+      "work_analyzer": "prompts/work_analyzer.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "work_builder": "prompts/work_builder.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md",
+      "merger": "prompts/celebrity/merger.md",
+      "correction_handler": "prompts/correction_handler.md"
+    },
+    "research_profile_bundle": {
+      "research": "prompts/celebrity/research.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md"
+    },
+    "research_profile_references": [],
+    "merge_strategy": "compact",
+    "quality_profile": "budget-friendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails",
+      "research/raw",
+      "research/merged",
+      "research/reviews",
+      "transcripts",
+      "subtitles"
+    ],
+    "storage_root": "skills/celebrity",
+    "research_tools": {
+      "subtitle_downloader": "tools/research/download_subtitles.sh",
+      "subtitle_cleaner": "tools/research/srt_to_transcript.py",
+      "research_merger": "tools/research/merge_research.py",
+      "quality_check": "tools/research/quality_check.py"
+    },
+    "created_from": [
+      "《抢占心智》",
+      "《人心红利》系列",
+      "《利势：营销36法》",
+      "播客《温柔一刀》访谈",
+      "证券时报专访",
+      "虎嗅F&M创新节访谈",
+      "浑水做空事件相关报道",
+      "分众传媒年报与公开披露"
+    ],
+    "corrections_count": 0
+  },
+  "source_context": {
+    "domain": "public",
+    "relationship_to_user": "public_figure",
+    "is_real_person": true,
+    "is_public_figure": true,
+    "is_fictional": false
+  },
+  "engine": {
+    "name": "dot-skill",
+    "kind": "meta-skill",
+    "character": "celebrity",
+    "research_profile": "budget-friendly",
+    "preset": "dot.celebrity.v1",
+    "prompt_bundle": {
+      "preset": "dot.celebrity.v1",
+      "intake": "prompts/celebrity/intake.md",
+      "research": "prompts/celebrity/research.md",
+      "work_analyzer": "prompts/work_analyzer.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "work_builder": "prompts/work_builder.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md",
+      "merger": "prompts/celebrity/merger.md",
+      "correction_handler": "prompts/correction_handler.md"
+    },
+    "research_profile_bundle": {
+      "research": "prompts/celebrity/research.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md"
+    },
+    "research_profile_references": [],
+    "merge_strategy": "compact",
+    "quality_profile": "budget-friendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails",
+      "research/raw",
+      "research/merged",
+      "research/reviews",
+      "transcripts",
+      "subtitles"
+    ],
+    "storage_root": "skills/celebrity",
+    "research_tools": {
+      "subtitle_downloader": "tools/research/download_subtitles.sh",
+      "subtitle_cleaner": "tools/research/srt_to_transcript.py",
+      "research_merger": "tools/research/merge_research.py",
+      "quality_check": "tools/research/quality_check.py"
+    }
+  },
+  "schema_version": "3",
+  "slug": "jiangnanchun",
+  "kind": "meta-skill",
+  "subtype": null,
+  "preset": "dot.celebrity.v1",
+  "id": "meta-skill.celebrity.jiangnanchun",
+  "artifacts": {
+    "combined_skill": "SKILL.md",
+    "work_skill": "work_skill.md",
+    "persona_skill": "persona_skill.md",
+    "work_doc": "work.md",
+    "persona_doc": "persona.md",
+    "manifest": "manifest.json",
+    "combined_name": "celebrity_jiangnanchun",
+    "work_name": "celebrity_jiangnanchun_work",
+    "persona_name": "celebrity_jiangnanchun_persona",
+    "combined_command": "celebrity-jiangnanchun",
+    "work_command": "celebrity-jiangnanchun-work",
+    "persona_command": "celebrity-jiangnanchun-persona"
+  },
+  "compat": {
+    "legacy_command": "/create-icon",
+    "legacy_storage_root": "skills/celebrity",
+    "legacy_type": "celebrity"
+  },
+  "summary": "江南春, 分众传媒创始人、董事长，中国电梯媒体模式开创者。从华东师大中文系诗人到广告大王，以'抢占心智'方法论和'人心红利'理念成为中国品牌营销领域最具影响力的思想家之一。经历三次重大危机（非典创业、金融危机断臂、浑水做空退市），每次都能逆势进化。擅长用金句、军事隐喻和二元对立框架表达复杂商业观点，既是理想主义布道者，也是现实主义商人。",
+  "created_at": "2026-04-24T17:21:09.901524+00:00",
+  "updated_at": "2026-04-24T17:21:09.901524+00:00",
+  "version": "v1",
+  "corrections_count": 0
+}
